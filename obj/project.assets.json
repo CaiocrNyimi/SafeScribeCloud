@@ -979,23 +979,23 @@
     ]
   },
   "packageFolders": {
-    "C:\\Users\\caioc\\.nuget\\packages\\": {},
+    "C:\\Users\\labsfiap\\.nuget\\packages\\": {},
     "C:\\Program Files (x86)\\Microsoft Visual Studio\\Shared\\NuGetPackages": {}
   },
   "project": {
     "version": "1.0.0",
     "restore": {
-      "projectUniqueName": "C:\\Users\\caioc\\SafeScribe.API\\SafeScribe.API.csproj",
+      "projectUniqueName": "C:\\Users\\labsfiap\\Downloads\\SafeScribe.API\\SafeScribe.API.csproj",
       "projectName": "SafeScribe.API",
-      "projectPath": "C:\\Users\\caioc\\SafeScribe.API\\SafeScribe.API.csproj",
-      "packagesPath": "C:\\Users\\caioc\\.nuget\\packages\\",
-      "outputPath": "C:\\Users\\caioc\\SafeScribe.API\\obj\\",
+      "projectPath": "C:\\Users\\labsfiap\\Downloads\\SafeScribe.API\\SafeScribe.API.csproj",
+      "packagesPath": "C:\\Users\\labsfiap\\.nuget\\packages\\",
+      "outputPath": "C:\\Users\\labsfiap\\Downloads\\SafeScribe.API\\obj\\",
       "projectStyle": "PackageReference",
       "fallbackFolders": [
         "C:\\Program Files (x86)\\Microsoft Visual Studio\\Shared\\NuGetPackages"
       ],
       "configFilePaths": [
-        "C:\\Users\\caioc\\AppData\\Roaming\\NuGet\\NuGet.Config",
+        "C:\\Users\\labsfiap\\AppData\\Roaming\\NuGet\\NuGet.Config",
         "C:\\Program Files (x86)\\NuGet\\Config\\Microsoft.VisualStudio.FallbackLocation.config",
         "C:\\Program Files (x86)\\NuGet\\Config\\Microsoft.VisualStudio.Offline.config"
       ],
@@ -1004,6 +1004,7 @@
       ],
       "sources": {
         "C:\\Program Files (x86)\\Microsoft SDKs\\NuGetPackages\\": {},
+        "C:\\Program Files\\dotnet\\library-packs": {},
         "https://api.nuget.org/v3/index.json": {}
       },
       "frameworks": {
@@ -1072,7 +1073,7 @@
             "privateAssets": "all"
           }
         },
-        "runtimeIdentifierGraphPath": "C:\\Program Files\\dotnet\\sdk\\9.0.304/PortableRuntimeIdentifierGraph.json"
+        "runtimeIdentifierGraphPath": "C:\\Program Files\\dotnet\\sdk\\9.0.300/PortableRuntimeIdentifierGraph.json"
       }
     }
   }
