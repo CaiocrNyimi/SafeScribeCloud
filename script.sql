@@ -1,0 +1,27 @@
+-- Criação da tabela Users
+IF NOT EXISTS (SELECT * FROM sys.tables WHERE name = 'Users')
+BEGIN
+  CREATE TABLE Users (
+    Id INT IDENTITY(1,1) PRIMARY KEY,
+    Username NVARCHAR(200) NOT NULL UNIQUE,
+    PasswordHash NVARCHAR(200) NOT NULL,
+    Role NVARCHAR(100) NOT NULL
+  );
+END
+
+-- Criação da tabela Notes
+IF NOT EXISTS (SELECT * FROM sys.tables WHERE name = 'Notes')
+BEGIN
+  CREATE TABLE Notes (
+    Id INT IDENTITY(1,1) PRIMARY KEY,
+    Title NVARCHAR(200) NOT NULL,
+    Content NVARCHAR(MAX) NOT NULL,
+    CreatedAt DATETIME2 NOT NULL DEFAULT GETUTCDATE(),
+    UserId INT NOT NULL
+  );
+
+  ALTER TABLE Notes
+  ADD CONSTRAINT FK_Notes_Users FOREIGN KEY (UserId)
+  REFERENCES Users(Id)
+  ON DELETE CASCADE;
+END
